@@ -6,7 +6,7 @@ from fds import parse, SIDE
 from asm6502 import assemble
 from extract import files, ORIG, ROOT, MSG_SITES
 import font
-VERSION = '0.2.3'
+VERSION = '0.8.0'
 SHA1 = 'cd8338b2adce9579a1876950ac1a2f275764efb3'
 EN = json.load(open(os.path.join(ROOT, 'work', 'translation', 'en', 'script.en.json'), encoding='utf-8'))
 SHORT = dict(Matsumoto='Matsu', Tsukahara='Tsuka', Yamashita='Yama', Wakamatsu='Waka', Yamamoto='Yama', Kawakami='Kawa',

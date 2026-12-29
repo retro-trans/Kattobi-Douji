@@ -19,8 +19,7 @@ The parts that most need a player are listed under [Status](#status).
 
 ## Play it
 
-**No patch has been released yet.** The current build is 0.2.3. Until the first release, you can [build it](#translate-it) from your own
-disk image. The build covers:
+The latest release is **[v0.8.0](https://github.com/retro-trans/Kattobi-Douji/releases/tag/v0.8.0)**, the first public version. It covers:
 
 - All 63 story messages, the credits, and the menus.
 - 11 teams, 99 player names, 11 skills and 15 match messages.
@@ -29,11 +28,15 @@ disk image. The build covers:
 
 ### Apply
 
-| Platform | Edition | Required input |
-| --- | --- | --- |
-| Famicom Disk System | Original (PAC-KTD) | Japanese disk as a headerless two-side `.fds` |
+The easiest way is [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest). Open **Automatic**, click
+**Refresh catalog**, select your Japanese `.fds`, choose **Latest** and click **Patch**. Or patch it yourself:
 
-Your `.fds` must match these values. The build tool refuses any other image.
+| Platform | Edition | Required input | Patch |
+| --- | --- | --- | --- |
+| Famicom Disk System | Original (PAC-KTD) | Japanese disk as a headerless two-side `.fds` | `Kattobi-Douji-English-v0.8.0.xdelta` |
+
+Your `.fds` must match these values. The patch refuses any other image, including one that already holds a saved game or one with a
+16-byte `FDS` header (131,016 bytes).
 
 | | |
 | --- | --- |
@@ -42,6 +45,12 @@ Your `.fds` must match these values. The build tool refuses any other image.
 | MD5 | `a5936bab5a16c9efd4dc5058c2be5889` |
 | SHA-1 | `cd8338b2adce9579a1876950ac1a2f275764efb3` |
 | SHA-256 | `a202513a1324ae4d6158baafdd9b4fd4fe2223972b5c3309a452923d629e7cd2` |
+
+Use Delta Patcher, or xdelta3 on the command line:
+
+    xdelta3 -d -s "Kattobi! Douji (Japan).fds" Kattobi-Douji-English-v0.8.0.xdelta "Kattobi! Douji (English v0.8.0).fds"
+
+The result must have the SHA-1 `24d25d8974cff6c6fc3f163170b2aad17d82e03e`.
 
 **Start the English disk from a cold boot and use the game's own save.** Saves from the Japanese version are not compatible, because
 the player names are stored differently. Emulator save states keep the old program in memory.
@@ -59,11 +68,11 @@ python tools/extract.py                             # export the Japanese text t
 python work/translation/en/make_script_en.py        # write script.en.json
 python tools/preview_story.py -v                    # show the wrapped story pages and any overflow
 python tools/build.py                               # build the English disk in work/output
-python tools/bps.py make "work/output/Kattobi! Douji (Japan).fds" "work/output/Kattobi! Douji (English v0.2.3).fds" "work/output/Kattobi! Douji (English v0.2.3).bps"
+python tools/bps.py make "work/output/Kattobi! Douji (Japan).fds" "work/output/Kattobi! Douji (English v0.8.0).fds" "work/output/Kattobi! Douji (English v0.8.0).bps"
 python tools/verify.py                              # read the disk back and check every record and the patch
 ```
 
-Without any changes this builds the exact 0.2.3 disk, SHA-1 `24d25d8974cff6c6fc3f163170b2aad17d82e03e`.
+Without any changes this builds the exact 0.8.0 disk above.
 
 A story box holds three lines of 128 pixels, and the line breaks are chosen for you. Letters other than those in
 [tools/font.py](tools/font.py) need to be drawn there first.

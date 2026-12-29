@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0 - 2026-12-29
+- First public release. Same disk bytes as 0.2.3; only the version number changed.
+- Disk SHA1 24d25d8974cff6c6fc3f163170b2aad17d82e03e.
+
 ## 0.2.3 - 2026-12-29
 - `extract.py` creates `work/source` when it is missing.
 - Two-line dialogue is no longer split into even halves: it breaks after a sentence when both halves fit, otherwise the first line is filled. No wording changed.

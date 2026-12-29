@@ -1,0 +1,15 @@
+# original game data, Japanese script text, local builds and emulator files stay local
+/work/source/
+/work/emulator/
+/work/output/
+/work/playtests/
+/work/ui/raw/
+/incoming/
+/tools/7zr.exe
+work/translation/**/*.ja.json
+__pycache__/
+*.fds
+*.rom
+*.bps
+*.xdelta
+*.log

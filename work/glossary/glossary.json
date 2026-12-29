@@ -1,0 +1,1004 @@
+{
+ "game": "Kattobi! Douji (FDS)",
+ "policy": "Names come from in-game kana; no official English list or outside character guide was found. Given name first in dialogue, no honorifics.",
+ "terms": [
+  {
+   "ja": "あおそ゛らか゛くえん",
+   "en": "Aozora",
+   "type": "team",
+   "ref": "team_0",
+   "note": ""
+  },
+  {
+   "ja": "た゛い5ちゅうか゛く",
+   "en": "Fifth JH",
+   "type": "team",
+   "ref": "team_1",
+   "note": "Written with the digit 5; spelled out so its scoreboard initial is F, not 5"
+  },
+  {
+   "ja": "うえまちちゅうか゛く",
+   "en": "Uemachi JH",
+   "type": "team",
+   "ref": "team_2",
+   "note": ""
+  },
+  {
+   "ja": "えいさいちゅうか゛く",
+   "en": "Eisai JH",
+   "type": "team",
+   "ref": "team_3",
+   "note": ""
+  },
+  {
+   "ja": "あらしか゛おか",
+   "en": "Arashigaoka",
+   "type": "team",
+   "ref": "team_4",
+   "note": ""
+  },
+  {
+   "ja": "アメリカンスクール",
+   "en": "American",
+   "type": "team",
+   "ref": "team_5",
+   "note": ""
+  },
+  {
+   "ja": "しらとりか゛くえん",
+   "en": "Shiratori",
+   "type": "team",
+   "ref": "team_6",
+   "note": ""
+  },
+  {
+   "ja": "えんまか゛くえん",
+   "en": "Enma",
+   "type": "team",
+   "ref": "team_7",
+   "note": ""
+  },
+  {
+   "ja": "たてのいちそ゛く",
+   "en": "Shield Clan",
+   "type": "team",
+   "ref": "team_8",
+   "note": ""
+  },
+  {
+   "ja": "けんいちそ゛く",
+   "en": "Sword Clan",
+   "type": "team",
+   "ref": "team_9",
+   "note": ""
+  },
+  {
+   "ja": "かけ゛のいちそ゛く",
+   "en": "Shadow Clan",
+   "type": "team",
+   "ref": "team_10",
+   "note": ""
+  },
+  {
+   "ja": "し゛かんさた゛ほう1",
+   "en": "Lag Swing 1",
+   "type": "skill",
+   "ref": "skill_0",
+   "note": ""
+  },
+  {
+   "ja": "し゛かんさた゛ほう2",
+   "en": "Lag Swing 2",
+   "type": "skill",
+   "ref": "skill_1",
+   "note": ""
+  },
+  {
+   "ja": "へんけ゛のし゛ゅつ",
+   "en": "Shape-Shift",
+   "type": "skill",
+   "ref": "skill_2",
+   "note": ""
+  },
+  {
+   "ja": "たつまきた゛ほう",
+   "en": "Whirl Swing",
+   "type": "skill",
+   "ref": "skill_3",
+   "note": ""
+  },
+  {
+   "ja": "よこくホームラン",
+   "en": "Called Shot",
+   "type": "skill",
+   "ref": "skill_4",
+   "note": ""
+  },
+  {
+   "ja": "し゛かんさとうほう1",
+   "en": "Lag Pitch 1",
+   "type": "skill",
+   "ref": "skill_5",
+   "note": ""
+  },
+  {
+   "ja": "し゛かんさとうほう2",
+   "en": "Lag Pitch 2",
+   "type": "skill",
+   "ref": "skill_6",
+   "note": ""
+  },
+  {
+   "ja": "へんけ゛のし゛ゅつ",
+   "en": "Shape-Shift",
+   "type": "skill",
+   "ref": "skill_7",
+   "note": ""
+  },
+  {
+   "ja": "たつまきとうほう",
+   "en": "Whirl Pitch",
+   "type": "skill",
+   "ref": "skill_8",
+   "note": ""
+  },
+  {
+   "ja": "なまりのホ゛ール",
+   "en": "Lead Ball",
+   "type": "skill",
+   "ref": "skill_9",
+   "note": ""
+  },
+  {
+   "ja": "ほのおのホ゛ール",
+   "en": "Flame Ball",
+   "type": "skill",
+   "ref": "skill_10",
+   "note": ""
+  },
+  {
+   "ja": "あおき",
+   "en": "Aoki",
+   "type": "player",
+   "ref": "name_00",
+   "note": "",
+   "team": "Aozora"
+  },
+  {
+   "ja": "かねた゛",
+   "en": "Kaneda",
+   "type": "player",
+   "ref": "name_01",
+   "note": "",
+   "team": "Aozora"
+  },
+  {
+   "ja": "あきお",
+   "en": "Akio",
+   "type": "player",
+   "ref": "name_02",
+   "note": "",
+   "team": "Aozora"
+  },
+  {
+   "ja": "と゛う<AF>",
+   "en": "Douji",
+   "type": "player",
+   "ref": "name_03",
+   "note": "",
+   "team": "Aozora"
+  },
+  {
+   "ja": "たもん",
+   "en": "Tamon",
+   "type": "player",
+   "ref": "name_04",
+   "note": "",
+   "team": "Aozora"
+  },
+  {
+   "ja": "なるも",
+   "en": "Narumo",
+   "type": "player",
+   "ref": "name_05",
+   "note": "",
+   "team": "Aozora"
+  },
+  {
+   "ja": "はは゛",
+   "en": "Haba",
+   "type": "player",
+   "ref": "name_06",
+   "note": "",
+   "team": "Aozora"
+  },
+  {
+   "ja": "まえかわ",
+   "en": "Maekawa",
+   "type": "player",
+   "ref": "name_07",
+   "note": "",
+   "team": "Aozora"
+  },
+  {
+   "ja": "やく",
+   "en": "Yaku",
+   "type": "player",
+   "ref": "name_08",
+   "note": "",
+   "team": "Aozora"
+  },
+  {
+   "ja": "おく゛り",
+   "en": "Oguri",
+   "type": "player",
+   "ref": "name_09",
+   "note": "",
+   "team": "Fifth JH"
+  },
+  {
+   "ja": "はやし",
+   "en": "Hayashi",
+   "type": "player",
+   "ref": "name_10",
+   "note": "",
+   "team": "Fifth JH"
+  },
+  {
+   "ja": "いいた゛",
+   "en": "Iida",
+   "type": "player",
+   "ref": "name_11",
+   "note": "",
+   "team": "Fifth JH"
+  },
+  {
+   "ja": "おしの",
+   "en": "Oshino",
+   "type": "player",
+   "ref": "name_12",
+   "note": "",
+   "team": "Fifth JH"
+  },
+  {
+   "ja": "もみた",
+   "en": "Momita",
+   "type": "player",
+   "ref": "name_13",
+   "note": "",
+   "team": "Fifth JH"
+  },
+  {
+   "ja": "きむら",
+   "en": "Kimura",
+   "type": "player",
+   "ref": "name_14",
+   "note": "",
+   "team": "Fifth JH"
+  },
+  {
+   "ja": "いしかわ",
+   "en": "Ishikawa",
+   "type": "player",
+   "ref": "name_15",
+   "note": "",
+   "team": "Fifth JH"
+  },
+  {
+   "ja": "きえた゛",
+   "en": "Kieda",
+   "type": "player",
+   "ref": "name_16",
+   "note": "",
+   "team": "Fifth JH"
+  },
+  {
+   "ja": "なか゛い",
+   "en": "Nagai",
+   "type": "player",
+   "ref": "name_17",
+   "note": "",
+   "team": "Fifth JH"
+  },
+  {
+   "ja": "さかい",
+   "en": "Sakai",
+   "type": "player",
+   "ref": "name_18",
+   "note": "",
+   "team": "Uemachi JH"
+  },
+  {
+   "ja": "まちた゛",
+   "en": "Machida",
+   "type": "player",
+   "ref": "name_19",
+   "note": "",
+   "team": "Uemachi JH"
+  },
+  {
+   "ja": "しは゛た",
+   "en": "Shibata",
+   "type": "player",
+   "ref": "name_20",
+   "note": "",
+   "team": "Uemachi JH"
+  },
+  {
+   "ja": "おおきと",
+   "en": "Okido",
+   "type": "player",
+   "ref": "name_21",
+   "note": "",
+   "team": "Uemachi JH"
+  },
+  {
+   "ja": "よしき",
+   "en": "Yoshiki",
+   "type": "player",
+   "ref": "name_22",
+   "note": "",
+   "team": "Uemachi JH"
+  },
+  {
+   "ja": "からき",
+   "en": "Karaki",
+   "type": "player",
+   "ref": "name_23",
+   "note": "",
+   "team": "Uemachi JH"
+  },
+  {
+   "ja": "まつもと",
+   "en": "Matsumoto",
+   "type": "player",
+   "ref": "name_24",
+   "note": "",
+   "team": "Uemachi JH",
+   "match_form": "Matsu"
+  },
+  {
+   "ja": "つかはら",
+   "en": "Tsukahara",
+   "type": "player",
+   "ref": "name_25",
+   "note": "",
+   "team": "Uemachi JH",
+   "match_form": "Tsuka"
+  },
+  {
+   "ja": "やました",
+   "en": "Yamashita",
+   "type": "player",
+   "ref": "name_26",
+   "note": "",
+   "team": "Uemachi JH",
+   "match_form": "Yama"
+  },
+  {
+   "ja": "わせた゛",
+   "en": "Waseda",
+   "type": "player",
+   "ref": "name_27",
+   "note": "",
+   "team": "Eisai JH"
+  },
+  {
+   "ja": "けいおう",
+   "en": "Keio",
+   "type": "player",
+   "ref": "name_28",
+   "note": "",
+   "team": "Eisai JH"
+  },
+  {
+   "ja": "ほうせい",
+   "en": "Hosei",
+   "type": "player",
+   "ref": "name_29",
+   "note": "",
+   "team": "Eisai JH"
+  },
+  {
+   "ja": "さいし゛",
+   "en": "Saijo",
+   "type": "player",
+   "ref": "name_30",
+   "note": "",
+   "team": "Eisai JH"
+  },
+  {
+   "ja": "めいし゛",
+   "en": "Meiji",
+   "type": "player",
+   "ref": "name_31",
+   "note": "",
+   "team": "Eisai JH"
+  },
+  {
+   "ja": "にほん",
+   "en": "Nihon",
+   "type": "player",
+   "ref": "name_32",
+   "note": "",
+   "team": "Eisai JH"
+  },
+  {
+   "ja": "とうかい",
+   "en": "Tokai",
+   "type": "player",
+   "ref": "name_33",
+   "note": "",
+   "team": "Eisai JH"
+  },
+  {
+   "ja": "つくは゛",
+   "en": "Tsukuba",
+   "type": "player",
+   "ref": "name_34",
+   "note": "",
+   "team": "Eisai JH"
+  },
+  {
+   "ja": "むさし",
+   "en": "Musashi",
+   "type": "player",
+   "ref": "name_35",
+   "note": "",
+   "team": "Eisai JH"
+  },
+  {
+   "ja": "わかまつ",
+   "en": "Wakamatsu",
+   "type": "player",
+   "ref": "name_36",
+   "note": "",
+   "team": "Arashigaoka",
+   "match_form": "Waka"
+  },
+  {
+   "ja": "やまもと",
+   "en": "Yamamoto",
+   "type": "player",
+   "ref": "name_37",
+   "note": "",
+   "team": "Arashigaoka",
+   "match_form": "Yama"
+  },
+  {
+   "ja": "おうさん",
+   "en": "Ohsan",
+   "type": "player",
+   "ref": "name_38",
+   "note": "",
+   "team": "Arashigaoka"
+  },
+  {
+   "ja": "たき",
+   "en": "Taki",
+   "type": "player",
+   "ref": "name_39",
+   "note": "",
+   "team": "Arashigaoka"
+  },
+  {
+   "ja": "たふ゛ち",
+   "en": "Tabuchi",
+   "type": "player",
+   "ref": "name_40",
+   "note": "",
+   "team": "Arashigaoka"
+  },
+  {
+   "ja": "かけふ",
+   "en": "Kakefu",
+   "type": "player",
+   "ref": "name_41",
+   "note": "",
+   "team": "Arashigaoka"
+  },
+  {
+   "ja": "たかき゛",
+   "en": "Takagi",
+   "type": "player",
+   "ref": "name_42",
+   "note": "",
+   "team": "Arashigaoka"
+  },
+  {
+   "ja": "かわかみ",
+   "en": "Kawakami",
+   "type": "player",
+   "ref": "name_43",
+   "note": "",
+   "team": "Arashigaoka",
+   "match_form": "Kawa"
+  },
+  {
+   "ja": "えなつ",
+   "en": "Enatsu",
+   "type": "player",
+   "ref": "name_44",
+   "note": "",
+   "team": "Arashigaoka"
+  },
+  {
+   "ja": "シ゛ョン",
+   "en": "John",
+   "type": "player",
+   "ref": "name_45",
+   "note": "",
+   "team": "American"
+  },
+  {
+   "ja": "ホ゜ール",
+   "en": "Paul",
+   "type": "player",
+   "ref": "name_46",
+   "note": "",
+   "team": "American"
+  },
+  {
+   "ja": "ヘ゛イ",
+   "en": "Bay",
+   "type": "player",
+   "ref": "name_47",
+   "note": "",
+   "team": "American"
+  },
+  {
+   "ja": "ハンク",
+   "en": "Hank",
+   "type": "player",
+   "ref": "name_48",
+   "note": "",
+   "team": "American"
+  },
+  {
+   "ja": "マーク",
+   "en": "Mark",
+   "type": "player",
+   "ref": "name_49",
+   "note": "",
+   "team": "American"
+  },
+  {
+   "ja": "エリック",
+   "en": "Eric",
+   "type": "player",
+   "ref": "name_50",
+   "note": "",
+   "team": "American"
+  },
+  {
+   "ja": "トム",
+   "en": "Tom",
+   "type": "player",
+   "ref": "name_51",
+   "note": "",
+   "team": "American"
+  },
+  {
+   "ja": "スミス",
+   "en": "Smith",
+   "type": "player",
+   "ref": "name_52",
+   "note": "",
+   "team": "American"
+  },
+  {
+   "ja": "ヘンリー",
+   "en": "Henry",
+   "type": "player",
+   "ref": "name_53",
+   "note": "",
+   "team": "American"
+  },
+  {
+   "ja": "みと゛り",
+   "en": "Midori",
+   "type": "player",
+   "ref": "name_54",
+   "note": "",
+   "team": "Shiratori"
+  },
+  {
+   "ja": "まさみ",
+   "en": "Masami",
+   "type": "player",
+   "ref": "name_55",
+   "note": "",
+   "team": "Shiratori"
+  },
+  {
+   "ja": "ゆか",
+   "en": "Yuka",
+   "type": "player",
+   "ref": "name_56",
+   "note": "",
+   "team": "Shiratori"
+  },
+  {
+   "ja": "えみ",
+   "en": "Emi",
+   "type": "player",
+   "ref": "name_57",
+   "note": "",
+   "team": "Shiratori"
+  },
+  {
+   "ja": "くみ",
+   "en": "Kumi",
+   "type": "player",
+   "ref": "name_58",
+   "note": "",
+   "team": "Shiratori"
+  },
+  {
+   "ja": "しけ゛み",
+   "en": "Shigemi",
+   "type": "player",
+   "ref": "name_59",
+   "note": "",
+   "team": "Shiratori"
+  },
+  {
+   "ja": "あすか",
+   "en": "Asuka",
+   "type": "player",
+   "ref": "name_60",
+   "note": "",
+   "team": "Shiratori"
+  },
+  {
+   "ja": "かえて゛",
+   "en": "Kaede",
+   "type": "player",
+   "ref": "name_61",
+   "note": "",
+   "team": "Shiratori"
+  },
+  {
+   "ja": "まみ",
+   "en": "Mami",
+   "type": "player",
+   "ref": "name_62",
+   "note": "",
+   "team": "Shiratori"
+  },
+  {
+   "ja": "ししまる",
+   "en": "Shishimaru",
+   "type": "player",
+   "ref": "name_63",
+   "note": "",
+   "team": "Enma",
+   "match_form": "Shishi"
+  },
+  {
+   "ja": "いぬかい",
+   "en": "Inukai",
+   "type": "player",
+   "ref": "name_64",
+   "note": "",
+   "team": "Enma"
+  },
+  {
+   "ja": "てつまる",
+   "en": "Tetsumaru",
+   "type": "player",
+   "ref": "name_65",
+   "note": "",
+   "team": "Enma",
+   "match_form": "Tetsu"
+  },
+  {
+   "ja": "た゛いこ",
+   "en": "Daigoro",
+   "type": "player",
+   "ref": "name_66",
+   "note": "",
+   "team": "Enma"
+  },
+  {
+   "ja": "わしお",
+   "en": "Washio",
+   "type": "player",
+   "ref": "name_67",
+   "note": "",
+   "team": "Enma"
+  },
+  {
+   "ja": "たかおか",
+   "en": "Takaoka",
+   "type": "player",
+   "ref": "name_68",
+   "note": "",
+   "team": "Enma"
+  },
+  {
+   "ja": "さるた",
+   "en": "Saruta",
+   "type": "player",
+   "ref": "name_69",
+   "note": "",
+   "team": "Enma"
+  },
+  {
+   "ja": "ねこやま",
+   "en": "Nekoyama",
+   "type": "player",
+   "ref": "name_70",
+   "note": "",
+   "team": "Enma",
+   "match_form": "Neko"
+  },
+  {
+   "ja": "くまた゛",
+   "en": "Kumada",
+   "type": "player",
+   "ref": "name_71",
+   "note": "",
+   "team": "Enma"
+  },
+  {
+   "ja": "たかもり",
+   "en": "Takamori",
+   "type": "player",
+   "ref": "name_72",
+   "note": "",
+   "team": "Shield Clan"
+  },
+  {
+   "ja": "ゆきち",
+   "en": "Yukichi",
+   "type": "player",
+   "ref": "name_73",
+   "note": "",
+   "team": "Shield Clan"
+  },
+  {
+   "ja": "しんさく",
+   "en": "Shinsaku",
+   "type": "player",
+   "ref": "name_74",
+   "note": "",
+   "team": "Shield Clan"
+  },
+  {
+   "ja": "りょうま",
+   "en": "Ryoma",
+   "type": "player",
+   "ref": "name_75",
+   "note": "",
+   "team": "Shield Clan"
+  },
+  {
+   "ja": "たいすけ",
+   "en": "Taisuke",
+   "type": "player",
+   "ref": "name_76",
+   "note": "",
+   "team": "Shield Clan"
+  },
+  {
+   "ja": "こういん",
+   "en": "Koin",
+   "type": "player",
+   "ref": "name_77",
+   "note": "",
+   "team": "Shield Clan"
+  },
+  {
+   "ja": "いそ゛う",
+   "en": "Izo",
+   "type": "player",
+   "ref": "name_78",
+   "note": "Team is named after late-shogunate figures; reading I-zo-u",
+   "team": "Shield Clan"
+  },
+  {
+   "ja": "かおる",
+   "en": "Kaoru",
+   "type": "player",
+   "ref": "name_79",
+   "note": "",
+   "team": "Shield Clan"
+  },
+  {
+   "ja": "としみち",
+   "en": "Toshimichi",
+   "type": "player",
+   "ref": "name_80",
+   "note": "",
+   "team": "Shield Clan",
+   "match_form": "Toshi"
+  },
+  {
+   "ja": "ひた゛",
+   "en": "Hida",
+   "type": "player",
+   "ref": "name_81",
+   "note": "",
+   "team": "Sword Clan"
+  },
+  {
+   "ja": "いか゛",
+   "en": "Iga",
+   "type": "player",
+   "ref": "name_82",
+   "note": "",
+   "team": "Sword Clan"
+  },
+  {
+   "ja": "しなの",
+   "en": "Shinano",
+   "type": "player",
+   "ref": "name_83",
+   "note": "",
+   "team": "Sword Clan"
+  },
+  {
+   "ja": "さつま",
+   "en": "Satsuma",
+   "type": "player",
+   "ref": "name_84",
+   "note": "",
+   "team": "Sword Clan"
+  },
+  {
+   "ja": "とさ",
+   "en": "Tosa",
+   "type": "player",
+   "ref": "name_85",
+   "note": "",
+   "team": "Sword Clan"
+  },
+  {
+   "ja": "さか゛",
+   "en": "Saga",
+   "type": "player",
+   "ref": "name_86",
+   "note": "",
+   "team": "Sword Clan"
+  },
+  {
+   "ja": "さか゛み",
+   "en": "Sagami",
+   "type": "player",
+   "ref": "name_87",
+   "note": "",
+   "team": "Sword Clan"
+  },
+  {
+   "ja": "みかわ",
+   "en": "Mikawa",
+   "type": "player",
+   "ref": "name_88",
+   "note": "",
+   "team": "Sword Clan"
+  },
+  {
+   "ja": "みの",
+   "en": "Mino",
+   "type": "player",
+   "ref": "name_89",
+   "note": "",
+   "team": "Sword Clan"
+  },
+  {
+   "ja": "おた゛",
+   "en": "Oda",
+   "type": "player",
+   "ref": "name_90",
+   "note": "",
+   "team": "Shadow Clan"
+  },
+  {
+   "ja": "たけた゛",
+   "en": "Takeda",
+   "type": "player",
+   "ref": "name_91",
+   "note": "",
+   "team": "Shadow Clan"
+  },
+  {
+   "ja": "とよとみ",
+   "en": "Toyotomi",
+   "type": "player",
+   "ref": "name_92",
+   "note": "",
+   "team": "Shadow Clan"
+  },
+  {
+   "ja": "いえやす",
+   "en": "Ieyasu",
+   "type": "player",
+   "ref": "name_93",
+   "note": "",
+   "team": "Shadow Clan"
+  },
+  {
+   "ja": "くろた゛",
+   "en": "Kuroda",
+   "type": "player",
+   "ref": "name_94",
+   "note": "",
+   "team": "Shadow Clan"
+  },
+  {
+   "ja": "けんしん",
+   "en": "Kenshin",
+   "type": "player",
+   "ref": "name_95",
+   "note": "",
+   "team": "Shadow Clan"
+  },
+  {
+   "ja": "た゛て",
+   "en": "Date",
+   "type": "player",
+   "ref": "name_96",
+   "note": "",
+   "team": "Shadow Clan"
+  },
+  {
+   "ja": "あけち",
+   "en": "Akechi",
+   "type": "player",
+   "ref": "name_97",
+   "note": "",
+   "team": "Shadow Clan"
+  },
+  {
+   "ja": "します゛",
+   "en": "Shimazu",
+   "type": "player",
+   "ref": "name_98",
+   "note": "",
+   "team": "Shadow Clan"
+  },
+  {
+   "ja": "さるとび どうじ",
+   "en": "Douji Sarutobi",
+   "type": "term",
+   "ref": "story_1E",
+   "note": "Hero; title spelling kept"
+  },
+  {
+   "ja": "まる あきお",
+   "en": "Akio Maru",
+   "type": "term",
+   "ref": "story_1E",
+   "note": "Best friend"
+  },
+  {
+   "ja": "じっちゃん",
+   "en": "Gramps",
+   "type": "term",
+   "ref": "story_20",
+   "note": ""
+  },
+  {
+   "ja": "ひだたかやま",
+   "en": "Hida-Takayama",
+   "type": "term",
+   "ref": "story_32",
+   "note": "Real place"
+  },
+  {
+   "ja": "おら",
+   "en": "I",
+   "type": "term",
+   "ref": "story_1E",
+   "note": "Rustic first person; carried by plain, eager phrasing"
+  },
+  {
+   "ja": "パワー",
+   "en": "POW",
+   "type": "term",
+   "ref": "ui_listhead",
+   "note": "Matches the in-game graphic"
+  }
+ ]
+}

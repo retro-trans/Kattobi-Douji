@@ -1,0 +1,205 @@
+[
+ {
+  "screen": "title",
+  "image": "title.png",
+  "elements": [
+   {
+    "label": "logo",
+    "x": 56,
+    "y": 16,
+    "width": 144,
+    "height": 64
+   }
+  ]
+ },
+ {
+  "screen": "map",
+  "image": "map.png",
+  "elements": [
+   {
+    "id": "map_eisai",
+    "label": "Eisai",
+    "x": 104,
+    "y": 32,
+    "width": 32,
+    "height": 8
+   },
+   {
+    "id": "map_uemachi",
+    "label": "Uemachi",
+    "x": 40,
+    "y": 48,
+    "width": 32,
+    "height": 8
+   },
+   {
+    "id": "map_american",
+    "label": "American School",
+    "x": 160,
+    "y": 48,
+    "width": 72,
+    "height": 8
+   },
+   {
+    "id": "map_daigo",
+    "label": "Fifth JH",
+    "x": 48,
+    "y": 112,
+    "width": 32,
+    "height": 8
+   },
+   {
+    "id": "map_shiratori",
+    "label": "Shiratori",
+    "x": 192,
+    "y": 112,
+    "width": 32,
+    "height": 8
+   },
+   {
+    "id": "map_arashi",
+    "label": "Arashigaoka",
+    "x": 104,
+    "y": 128,
+    "width": 56,
+    "height": 8
+   },
+   {
+    "id": "map_aozora",
+    "label": "Aozora",
+    "x": 24,
+    "y": 176,
+    "width": 32,
+    "height": 8
+   }
+  ]
+ },
+ {
+  "screen": "lineup",
+  "image": "lineup.png",
+  "elements": [
+   {
+    "label": "left names",
+    "x": 48,
+    "y": 80,
+    "width": 40,
+    "height": 136
+   },
+   {
+    "label": "right names",
+    "x": 168,
+    "y": 80,
+    "width": 40,
+    "height": 136
+   },
+   {
+    "label": "left team",
+    "x": 24,
+    "y": 40,
+    "width": 88,
+    "height": 8
+   },
+   {
+    "label": "right team",
+    "x": 144,
+    "y": 40,
+    "width": 88,
+    "height": 8
+   }
+  ]
+ },
+ {
+  "screen": "match",
+  "image": "match.png",
+  "elements": [
+   {
+    "label": "left name",
+    "x": 16,
+    "y": 56,
+    "width": 32,
+    "height": 8
+   },
+   {
+    "label": "right name",
+    "x": 208,
+    "y": 56,
+    "width": 32,
+    "height": 8
+   },
+   {
+    "label": "message",
+    "x": 72,
+    "y": 72,
+    "width": 112,
+    "height": 8
+   },
+   {
+    "label": "inning/score",
+    "x": 72,
+    "y": 56,
+    "width": 112,
+    "height": 8
+   }
+  ]
+ },
+ {
+  "screen": "skills",
+  "image": "skills.png",
+  "elements": [
+   {
+    "label": "batting list",
+    "x": 32,
+    "y": 72,
+    "width": 88,
+    "height": 88
+   },
+   {
+    "label": "pitching list",
+    "x": 144,
+    "y": 72,
+    "width": 88,
+    "height": 88
+   }
+  ]
+ },
+ {
+  "screen": "skill in match",
+  "image": "skill_in_match.png",
+  "elements": [
+   {
+    "label": "skill name",
+    "x": 72,
+    "y": 72,
+    "width": 88,
+    "height": 8
+   },
+   {
+    "label": "cost",
+    "x": 168,
+    "y": 72,
+    "width": 16,
+    "height": 8
+   }
+  ]
+ },
+ {
+  "screen": "story",
+  "image": "story.png",
+  "elements": [
+   {
+    "label": "upper box",
+    "x": 48,
+    "y": 44,
+    "width": 128,
+    "height": 40
+   },
+   {
+    "label": "lower box",
+    "x": 80,
+    "y": 140,
+    "width": 128,
+    "height": 40
+   }
+  ]
+ }
+]
